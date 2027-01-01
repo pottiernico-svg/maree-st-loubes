@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T12:18:00.778Z",
+  "updatedAt": "2027-01-01T12:47:15.509Z",
   "source": "maree.info Bordeaux",
   "offsetMinutes": 20,
   "spot": {
@@ -8,34 +8,6 @@
     "lon": -0.445861
   },
   "events": [
-    {
-      "type": "low",
-      "timeBordeaux": "2026-12-29T18:02:00.000Z",
-      "timeLocal": "2026-12-29T18:22:00.000Z",
-      "height": 0.15,
-      "coeff": null
-    },
-    {
-      "type": "high",
-      "timeBordeaux": "2026-12-29T22:38:00.000Z",
-      "timeLocal": "2026-12-29T22:58:00.000Z",
-      "height": 4.7,
-      "coeff": 73
-    },
-    {
-      "type": "low",
-      "timeBordeaux": "2026-12-30T06:21:00.000Z",
-      "timeLocal": "2026-12-30T06:41:00.000Z",
-      "height": 0.25,
-      "coeff": null
-    },
-    {
-      "type": "high",
-      "timeBordeaux": "2026-12-30T11:05:00.000Z",
-      "timeLocal": "2026-12-30T11:25:00.000Z",
-      "height": 4.9,
-      "coeff": 67
-    },
     {
       "type": "low",
       "timeBordeaux": "2026-12-30T18:43:00.000Z",
@@ -231,6 +203,34 @@
       "timeLocal": "2027-01-06T18:08:00.000Z",
       "height": 4.7,
       "coeff": 65
+    },
+    {
+      "type": "low",
+      "timeBordeaux": "2027-01-07T01:16:00.000Z",
+      "timeLocal": "2027-01-07T01:36:00.000Z",
+      "height": 0.4,
+      "coeff": null
+    },
+    {
+      "type": "high",
+      "timeBordeaux": "2027-01-07T06:05:00.000Z",
+      "timeLocal": "2027-01-07T06:25:00.000Z",
+      "height": 4.95,
+      "coeff": 68
+    },
+    {
+      "type": "low",
+      "timeBordeaux": "2027-01-07T13:39:00.000Z",
+      "timeLocal": "2027-01-07T13:59:00.000Z",
+      "height": 0.25,
+      "coeff": null
+    },
+    {
+      "type": "high",
+      "timeBordeaux": "2027-01-07T18:24:00.000Z",
+      "timeLocal": "2027-01-07T18:44:00.000Z",
+      "height": 4.8,
+      "coeff": 70
     }
   ]
 }
